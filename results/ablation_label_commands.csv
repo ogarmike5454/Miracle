@@ -1,0 +1,31 @@
+analysis,repo,is_bug,value,variant,model,sd,auc,pred_bug_share
+reports_with_label_commands,kubernetes,1.0,260.0,,,,,
+reports_with_label_commands,kubernetes,0.0,1317.0,,,,,
+reports_with_label_commands,eclipse,1.0,0.0,,,,,
+reports_with_label_commands,eclipse,0.0,0.0,,,,,
+pooled_cv_macro_f1,all,,0.8934969163185231,combined,LR,0.010679624168995124,,
+pooled_cv_macro_f1,kubernetes,,0.9147958563620248,combined,LR,0.011312951835969623,,
+pooled_cv_macro_f1,eclipse,,0.6947158334577175,combined,LR,0.04806347609302314,,
+pooled_cv_macro_f1,all,,0.892437296375229,combined,Linear SVM,0.009637180337105823,,
+pooled_cv_macro_f1,kubernetes,,0.9134094957293667,combined,Linear SVM,0.010577756718655474,,
+pooled_cv_macro_f1,eclipse,,0.7175449635535998,combined,Linear SVM,0.03534623219381214,,
+pooled_cv_macro_f1,all,,0.8610041264404077,combined,MNB,0.009983246454914862,,
+pooled_cv_macro_f1,kubernetes,,0.8827863379927944,combined,MNB,0.010530417181384583,,
+pooled_cv_macro_f1,eclipse,,0.6221328526540627,combined,MNB,0.03190576758057031,,
+pooled_cv_macro_f1,all,,0.8931431366924774,no_label_commands,LR,0.010758123253504106,,
+pooled_cv_macro_f1,kubernetes,,0.9142788219235378,no_label_commands,LR,0.011509283530817071,,
+pooled_cv_macro_f1,eclipse,,0.6960105666826619,no_label_commands,LR,0.04747890426479242,,
+pooled_cv_macro_f1,all,,0.8887173311457639,no_label_commands,Linear SVM,0.010005185465657405,,
+pooled_cv_macro_f1,kubernetes,,0.9085062256127894,no_label_commands,Linear SVM,0.01107692007763573,,
+pooled_cv_macro_f1,eclipse,,0.7227364280832345,no_label_commands,Linear SVM,0.035211451488298934,,
+pooled_cv_macro_f1,all,,0.8616367800333259,no_label_commands,MNB,0.010137852697583724,,
+pooled_cv_macro_f1,kubernetes,,0.8833430460342799,no_label_commands,MNB,0.010724731634119009,,
+pooled_cv_macro_f1,eclipse,,0.6217249117289514,no_label_commands,MNB,0.03224420481598572,,
+within_repo_cv_macro_f1,kubernetes,,0.9140320584088087,combined,LR,0.008878862431641571,,
+within_repo_cv_macro_f1,kubernetes,,0.913076757773965,no_label_commands,LR,0.008872742933266923,,
+within_repo_cv_macro_f1,eclipse,,0.6946506751858054,combined,LR,0.03394227469372075,,
+within_repo_cv_macro_f1,eclipse,,0.6946506751858054,no_label_commands,LR,0.03394227469372075,,
+transfer_macro_f1,kubernetes->eclipse,,0.3868351281253907,combined,LR,,0.691811468653804,0.0028129395218002813
+transfer_macro_f1,kubernetes->eclipse,,0.3873842592592593,no_label_commands,LR,,0.7001127016434255,0.0014064697609001407
+transfer_macro_f1,eclipse->kubernetes,,0.33483989391295194,combined,LR,,0.8312416,0.0014
+transfer_macro_f1,eclipse->kubernetes,,0.33483989391295194,no_label_commands,LR,,0.8240712000000001,0.0014

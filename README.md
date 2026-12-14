@@ -28,6 +28,7 @@ python -I scripts/make_figures.py results figs
 * `scripts/indicator_rules.py` – all 73 category regular expressions and 8 causal patterns.
 * `scripts/run_experiments.py` – every number reported in the paper.
 * `scripts/make_figures.py` – Fig. 1 and Fig. 2.
+* `scripts/ablation_label_commands.py` – removes only label-command lines (`/kind`, `/sig`, ...) and reruns pooled CV, within-repository CV and transfer (`python -I scripts/ablation_label_commands.py data/all_repos_combined.csv results`, about 4 minutes).
 
 Environment used: Python 3.13.18, scikit-learn 1.9.1, NumPy 2.5.3, pandas 3.0.5, SciPy 1.18.1. Random seed 42.
 
@@ -45,6 +46,7 @@ Environment used: Python 3.13.18, scikit-learn 1.9.1, NumPy 2.5.3, pandas 3.0.5,
 | `results/indicator_prevalence.csv` | Indicator prevalence in bugs and non-bugs, full and stripped text |
 | `results/indicator_flags_*.csv` | Per-report indicator flags |
 | `results/chi2_*.csv`, `results/lr_coef_*.csv` | Chi-square associations and LR coefficients |
+| `results/ablation_label_commands.csv` | Label-command-only ablation |
 | `results/results.json` | Provenance counts, McNemar tests, bootstrap CIs, near-duplicate check, explanation examples |
 
 ## Optional indicator annotation
