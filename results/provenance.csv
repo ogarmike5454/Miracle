@@ -1,0 +1,5 @@
+repo,is_bug,n,created_min,created_max,closed_share,no_label,url_repo
+eclipse,0,442,2022-03-27,2026-03-24,0.6900452488687783,291,['eclipse-platform/eclipse.platform']
+eclipse,1,269,2022-04-29,2026-03-19,0.758364312267658,0,['eclipse-platform/eclipse.platform']
+kubernetes,0,2500,2023-07-18,2026-03-21,1.0,0,['kubernetes/kubernetes']
+kubernetes,1,2500,2022-10-03,2026-03-21,1.0,0,['kubernetes/kubernetes']

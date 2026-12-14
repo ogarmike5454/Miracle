@@ -1,0 +1,628 @@
+{
+  "latest_timestamp": "2026-03-26T03:10:29+00:00",
+  "dup_repo_id": 0,
+  "dup_exact_text": 3,
+  "dup_title": 33,
+  "k_bug_kindbug": 2495,
+  "k_bug_regression_only": 5,
+  "e_bug_bug": 258,
+  "e_bug_regression_only": 11,
+  "e_nonbug_unlabelled": 291,
+  "what_happened_kubernetes_0": 245,
+  "what_happened_kubernetes_1": 2314,
+  "what_happened_eclipse_0": 0,
+  "what_happened_eclipse_1": 0,
+  "slash_kind_bug_kubernetes_0": 2,
+  "slash_kind_bug_kubernetes_1": 93,
+  "slash_kind_bug_eclipse_0": 0,
+  "slash_kind_bug_eclipse_1": 0,
+  "slash_kind_any_kubernetes_0": 359,
+  "slash_kind_any_kubernetes_1": 111,
+  "slash_kind_any_eclipse_0": 0,
+  "slash_kind_any_eclipse_1": 0,
+  "feature_heading_kubernetes_0": 555,
+  "feature_heading_kubernetes_1": 8,
+  "feature_heading_eclipse_0": 0,
+  "feature_heading_eclipse_1": 0,
+  "failing_heading_kubernetes_0": 710,
+  "failing_heading_kubernetes_1": 7,
+  "failing_heading_eclipse_0": 0,
+  "failing_heading_eclipse_1": 0,
+  "median_words_full": {
+    "eclipse_0": 87.5,
+    "eclipse_1": 146.0,
+    "kubernetes_0": 135.0,
+    "kubernetes_1": 307.0
+  },
+  "median_words_clean": {
+    "eclipse_0": 82.5,
+    "eclipse_1": 130.0,
+    "kubernetes_0": 103.0,
+    "kubernetes_1": 213.0
+  },
+  "holdout_test_comp": {
+    "eclipse_0": 72,
+    "eclipse_1": 45,
+    "kubernetes_0": 517,
+    "kubernetes_1": 509
+  },
+  "n_features_combined": 24927,
+  "n_features_combined_no_template": 23479,
+  "boot_ci": {
+    "LR": [
+      0.8782913639419818,
+      0.9142262621022107
+    ],
+    "MNB": [
+      0.8465625855195927,
+      0.8870615560910518
+    ],
+    "Linear SVM": [
+      0.8886925916980091,
+      0.9220667762879964
+    ],
+    "LR-MNB": [
+      0.01743986541989036,
+      0.04186210414754186
+    ],
+    "LR-SVM": [
+      -0.020348381543434293,
+      0.0017337970237644171
+    ]
+  },
+  "mcnemar_LR_vs_MNB": {
+    "only_first_wrong": 9,
+    "only_second_wrong": 42,
+    "chi2_cc": 20.07843137254902,
+    "p_exact": 3.3888279489246997e-06
+  },
+  "mcnemar_LR_vs_SVM": {
+    "only_first_wrong": 25,
+    "only_second_wrong": 15,
+    "chi2_cc": 2.025,
+    "p_exact": 0.1538599441628321
+  },
+  "near_dup_test_ge_0.9": 20,
+  "near_dup_test_ge_0.8": 44,
+  "LR_macro_f1_excluding_near_dups": 0.8961867356070399,
+  "n_excluding_near_dups": 1099,
+  "near_dup_ge_0.9_by_repo": {
+    "kubernetes": 15,
+    "eclipse": 5
+  },
+  "coef_tables": {
+    "combined": {
+      "pos": [
+        [
+          "details",
+          2.5840996415744386
+        ],
+        [
+          "kind bug",
+          2.52155461940119
+        ],
+        [
+          "version",
+          2.477839428070671
+        ],
+        [
+          "happened",
+          2.2661527308577463
+        ],
+        [
+          "reproduce",
+          2.147586490954324
+        ],
+        [
+          "applicable",
+          2.1214535487590096
+        ],
+        [
+          "bug",
+          1.9399520849669816
+        ],
+        [
+          "os",
+          1.7755473078214756
+        ],
+        [
+          "expect",
+          1.6746353951059825
+        ],
+        [
+          "did",
+          1.6342414434428232
+        ],
+        [
+          "precisely",
+          1.6116733599708803
+        ],
+        [
+          "reproduce minimally",
+          1.5993944370605477
+        ],
+        [
+          "minimally precisely",
+          1.5993944370605477
+        ],
+        [
+          "did expect",
+          1.5989958100011712
+        ],
+        [
+          "precisely possible",
+          1.5957717929588173
+        ]
+      ],
+      "neg": [
+        [
+          "like added",
+          -2.6332569730768
+        ],
+        [
+          "needed",
+          -2.5569032867302846
+        ],
+        [
+          "like",
+          -2.264479899316727
+        ],
+        [
+          "added",
+          -1.9506947863210164
+        ],
+        [
+          "failing",
+          -1.5368570472142804
+        ],
+        [
+          "sig",
+          -1.471633839602044
+        ],
+        [
+          "testgrid",
+          -1.4273463996217979
+        ],
+        [
+          "support",
+          -1.3946739084738207
+        ],
+        [
+          "flaking",
+          -1.3220709688558168
+        ],
+        [
+          "failure",
+          -1.2398301619926662
+        ],
+        [
+          "jobs",
+          -1.1959729849305183
+        ],
+        [
+          "sig sig",
+          -1.0818061578235203
+        ],
+        [
+          "testgrid link",
+          -1.060187117932558
+        ],
+        [
+          "relevant sig",
+          -1.0419372050657407
+        ],
+        [
+          "reason failure",
+          -1.0367549742638447
+        ]
+      ]
+    },
+    "combined_no_template": {
+      "pos": [
+        [
+          "version",
+          2.6715122188153937
+        ],
+        [
+          "v1",
+          2.6670995377097717
+        ],
+        [
+          "create",
+          2.138777951929796
+        ],
+        [
+          "linux",
+          1.5890059896194355
+        ],
+        [
+          "pod",
+          1.5303427916375263
+        ],
+        [
+          "version v1",
+          1.5078391718837996
+        ],
+        [
+          "doesn",
+          1.4245894348089436
+        ],
+        [
+          "reproduce",
+          1.382356716981393
+        ],
+        [
+          "gke",
+          1.3351453955553811
+        ],
+        [
+          "25",
+          1.3311130422328514
+        ],
+        [
+          "server version",
+          1.314075969774598
+        ],
+        [
+          "kube",
+          1.3079938527329735
+        ],
+        [
+          "data",
+          1.29856404796175
+        ],
+        [
+          "csi",
+          1.2845612647542668
+        ],
+        [
+          "26",
+          1.2673853831604465
+        ]
+      ],
+      "neg": [
+        [
+          "support",
+          -2.1538410924684244
+        ],
+        [
+          "sig",
+          -2.039676384321378
+        ],
+        [
+          "need",
+          -2.0095934028367197
+        ],
+        [
+          "add",
+          -2.00706500648275
+        ],
+        [
+          "currently",
+          -1.7569001808935112
+        ],
+        [
+          "testgrid",
+          -1.5948474266402075
+        ],
+        [
+          "like",
+          -1.5761144675044794
+        ],
+        [
+          "prow",
+          -1.543679784327448
+        ],
+        [
+          "testgrid k8s",
+          -1.523241782302346
+        ],
+        [
+          "https testgrid",
+          -1.516935898853566
+        ],
+        [
+          "failing",
+          -1.4905323746520005
+        ],
+        [
+          "ci",
+          -1.4593774460767255
+        ],
+        [
+          "ci kubernetes",
+          -1.4089582318642888
+        ],
+        [
+          "https prow",
+          -1.3854068425660107
+        ],
+        [
+          "io sig",
+          -1.3514080689182046
+        ]
+      ]
+    }
+  },
+  "lr_intercept": -1.6810438942689796,
+  "example_fp": {
+    "issue_id": 122461,
+    "repo": "kubernetes",
+    "prob": 0.9758162038659761,
+    "title": "Modify the metadata.name length verification rule in the source code\uff0cwhich will not take effect after compilation",
+    "labels": "kind/support, sig/api-machinery, triage/accepted",
+    "top_bug": [
+      [
+        "details",
+        0.26520865342277805
+      ],
+      [
+        "version",
+        0.2148874620477188
+      ],
+      [
+        "details details",
+        0.11007181811141946
+      ],
+      [
+        "applicable",
+        0.10584110777718146
+      ],
+      [
+        "os",
+        0.1047326869848003
+      ],
+      [
+        "linux",
+        0.0712855532481972
+      ]
+    ],
+    "top_nonbug": [
+      [
+        "modify",
+        -0.05922487117257097
+      ],
+      [
+        "source",
+        -0.028836295499263014
+      ],
+      [
+        "k8s",
+        -0.015762935772985914
+      ],
+      [
+        "07z goversion",
+        -0.014963041368585941
+      ],
+      [
+        "version paste",
+        -0.014694241221375871
+      ],
+      [
+        "characters",
+        -0.014626004677633569
+      ]
+    ]
+  },
+  "example_fn": {
+    "issue_id": 127610,
+    "repo": "kubernetes",
+    "prob": 0.03464466070078796,
+    "title": "[Flaky test] GCE Conformance Kubernetes e2e suite.[It] [sig-node] Pods should support retrieving logs from the container over websockets [NodeConformance] [Conformance]",
+    "labels": "kind/bug, sig/node, kind/flake, triage/needs-information, needs-triage",
+    "top_bug": [
+      [
+        "log",
+        0.08252243565947834
+      ],
+      [
+        "09",
+        0.04629625145073011
+      ],
+      [
+        "latest",
+        0.041143063146379
+      ],
+      [
+        "failed",
+        0.0352106790247059
+      ],
+      [
+        "v1",
+        0.03426924488506593
+      ],
+      [
+        "container",
+        0.03389959963277139
+      ]
+    ],
+    "top_nonbug": [
+      [
+        "flaking",
+        -0.09765766046972861
+      ],
+      [
+        "sig",
+        -0.07948908741321155
+      ],
+      [
+        "support",
+        -0.0769692222521934
+      ],
+      [
+        "testgrid",
+        -0.06782996123652486
+      ],
+      [
+        "ci",
+        -0.06685408913498996
+      ],
+      [
+        "failure",
+        -0.06268550394140285
+      ]
+    ]
+  },
+  "example_transfer_fail": {
+    "issue_id": 113643,
+    "prob": 0.15527705898355068,
+    "title": "the status of pvc is pending",
+    "top_bug": [
+      [
+        "version",
+        0.0772681908170855
+      ],
+      [
+        "details",
+        0.07612764277629185
+      ],
+      [
+        "os",
+        0.05507665328322883
+      ],
+      [
+        "reproduce",
+        0.05434918607350977
+      ],
+      [
+        "user",
+        0.032923380633146586
+      ],
+      [
+        "tools",
+        0.029165564416490347
+      ]
+    ],
+    "top_nonbug": [
+      [
+        "https user",
+        -0.12266923632623418
+      ],
+      [
+        "images githubusercontent",
+        -0.12266923632623418
+      ],
+      [
+        "githubusercontent",
+        -0.12266923632623418
+      ],
+      [
+        "githubusercontent com",
+        -0.12266923632623418
+      ],
+      [
+        "user images",
+        -0.12266923632623418
+      ],
+      [
+        "images",
+        -0.11794673150256257
+      ]
+    ]
+  },
+  "eclipse_lr_top_pos": [
+    [
+      "fix",
+      1.0542214492981492
+    ],
+    [
+      "assets",
+      0.9344607344259238
+    ],
+    [
+      "reproduce",
+      0.9150061353220248
+    ],
+    [
+      "eclipse jdt",
+      0.9014072933313528
+    ],
+    [
+      "2025",
+      0.8976413341583983
+    ],
+    [
+      "java",
+      0.8484101889246616
+    ],
+    [
+      "ui",
+      0.8260157906830995
+    ],
+    [
+      "steps reproduce",
+      0.7312280935699706
+    ],
+    [
+      "steps",
+      0.7268680226469026
+    ],
+    [
+      "terminal",
+      0.7044224117224698
+    ]
+  ],
+  "eclipse_lr_top_neg": [
+    [
+      "currently",
+      -0.7676274706795035
+    ],
+    [
+      "suggestion",
+      -0.6716574008371591
+    ],
+    [
+      "random failing",
+      -0.6578904323108209
+    ],
+    [
+      "core tests",
+      -0.6556905888891458
+    ],
+    [
+      "failing",
+      -0.6497140862001043
+    ],
+    [
+      "use",
+      -0.6460638353028559
+    ],
+    [
+      "like",
+      -0.6070842666391991
+    ],
+    [
+      "assert",
+      -0.6037664964554216
+    ],
+    [
+      "githubusercontent",
+      -0.5838536817807298
+    ],
+    [
+      "https user",
+      -0.5838536817807298
+    ]
+  ],
+  "eclipse_lr_intercept": -1.058235090343167,
+  "E2K_vocab_overlap": 1.0,
+  "dependency_term_hits_bug": {
+    "\\bversion\\b": 2450,
+    "\\bbuild\\b": 236,
+    "\\bupgrade\\b": 164,
+    "\\bdependencies\\b": 29,
+    "\\bcompile\\w*\\b": 609,
+    "\\bpackage\\b": 134,
+    "\\bmodule\\b": 41,
+    "\\blibrary\\b": 48,
+    "\\bdependency\\b": 37,
+    "\\bdowngrade\\b": 7
+  },
+  "env": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1"
+  }
+}

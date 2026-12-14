@@ -1,0 +1,501 @@
+repo,variant,model,fold,macro_f1,auc
+kubernetes,combined,Majority,0,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,0,0.4789953109577986,0.479
+kubernetes,combined,MNB,0,0.8715060693305064,0.9248120000000001
+kubernetes,combined,LR,0,0.9038754225476218,0.9358840000000002
+kubernetes,combined,Linear SVM,0,0.8977644492911669,0.9475359999999999
+kubernetes,combined,Majority,1,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,1,0.4789953109577986,0.479
+kubernetes,combined,MNB,1,0.8806647873877722,0.924668
+kubernetes,combined,LR,1,0.9159835327724234,0.9375880000000001
+kubernetes,combined,Linear SVM,1,0.9188889589848502,0.9444959999999999
+kubernetes,combined,Majority,2,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,2,0.4789953109577986,0.479
+kubernetes,combined,MNB,2,0.8804950917626974,0.92722
+kubernetes,combined,LR,2,0.9219550461065573,0.939876
+kubernetes,combined,Linear SVM,2,0.9248857512276172,0.9523719999999999
+kubernetes,combined,Majority,3,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,3,0.4789953109577986,0.479
+kubernetes,combined,MNB,3,0.8726146593445172,0.9159679999999999
+kubernetes,combined,LR,3,0.8999515765630566,0.9285160000000001
+kubernetes,combined,Linear SVM,3,0.9008785762559135,0.9392360000000001
+kubernetes,combined,Majority,4,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,4,0.4789953109577986,0.479
+kubernetes,combined,MNB,4,0.8958496068322658,0.932116
+kubernetes,combined,LR,4,0.925992599259926,0.9482679999999999
+kubernetes,combined,Linear SVM,4,0.927989630506793,0.952992
+kubernetes,combined,Majority,5,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,5,0.4789953109577986,0.479
+kubernetes,combined,MNB,5,0.8867280340096572,0.9339839999999999
+kubernetes,combined,LR,5,0.917991799179918,0.945036
+kubernetes,combined,Linear SVM,5,0.9109143887275672,0.952716
+kubernetes,combined,Majority,6,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,6,0.4789953109577986,0.479
+kubernetes,combined,MNB,6,0.8796224961479199,0.922684
+kubernetes,combined,LR,6,0.9099639855942376,0.9387239999999999
+kubernetes,combined,Linear SVM,6,0.9138756364189891,0.942868
+kubernetes,combined,Majority,7,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,7,0.4789953109577986,0.479
+kubernetes,combined,MNB,7,0.8763042111879321,0.9233560000000001
+kubernetes,combined,LR,7,0.9129267714147598,0.9338639999999999
+kubernetes,combined,Linear SVM,7,0.9098832086383953,0.946512
+kubernetes,combined,Majority,8,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,8,0.4789953109577986,0.479
+kubernetes,combined,MNB,8,0.875801282051282,0.922216
+kubernetes,combined,LR,8,0.9169979249481237,0.9397479999999999
+kubernetes,combined,Linear SVM,8,0.9139418246734792,0.9470719999999999
+kubernetes,combined,Majority,9,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,9,0.4789953109577986,0.479
+kubernetes,combined,MNB,9,0.882618627922119,0.9179839999999999
+kubernetes,combined,LR,9,0.9098832086383953,0.927744
+kubernetes,combined,Linear SVM,9,0.9067941081849806,0.93284
+kubernetes,combined,Majority,10,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,10,0.4789953109577986,0.479
+kubernetes,combined,MNB,10,0.8814837431853153,0.9289839999999999
+kubernetes,combined,LR,10,0.9199679871948779,0.936116
+kubernetes,combined,Linear SVM,10,0.9129267714147598,0.940288
+kubernetes,combined,Majority,11,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,11,0.4789953109577986,0.479
+kubernetes,combined,MNB,11,0.862642733750485,0.913032
+kubernetes,combined,LR,11,0.9139779783624609,0.931936
+kubernetes,combined,Linear SVM,11,0.9048552848883151,0.943372
+kubernetes,combined,Majority,12,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,12,0.4789953109577986,0.479
+kubernetes,combined,MNB,12,0.8806389327716342,0.9284680000000001
+kubernetes,combined,LR,12,0.912916312576386,0.937824
+kubernetes,combined,Linear SVM,12,0.9158653846153846,0.948732
+kubernetes,combined,Majority,13,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,13,0.4789953109577986,0.479
+kubernetes,combined,MNB,13,0.8837950144054112,0.926884
+kubernetes,combined,LR,13,0.9119774662313552,0.943628
+kubernetes,combined,Linear SVM,13,0.9069321535399306,0.951516
+kubernetes,combined,Majority,14,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,14,0.4789953109577986,0.479
+kubernetes,combined,MNB,14,0.8896025692492975,0.9236279999999999
+kubernetes,combined,LR,14,0.9129365307309029,0.9377320000000001
+kubernetes,combined,Linear SVM,14,0.9118858040019866,0.9463799999999999
+kubernetes,combined,Majority,15,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,15,0.4789953109577986,0.479
+kubernetes,combined,MNB,15,0.8826704212131878,0.930044
+kubernetes,combined,LR,15,0.912953952640947,0.942052
+kubernetes,combined,Linear SVM,15,0.9089124648787485,0.947548
+kubernetes,combined,Majority,16,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,16,0.4789953109577986,0.479
+kubernetes,combined,MNB,16,0.8735447611401044,0.9189720000000001
+kubernetes,combined,LR,16,0.9099564189067508,0.9307639999999999
+kubernetes,combined,Linear SVM,16,0.9038461538461539,0.935812
+kubernetes,combined,Majority,17,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,17,0.4789953109577986,0.479
+kubernetes,combined,MNB,17,0.8948560579433245,0.9357040000000001
+kubernetes,combined,LR,17,0.924999324993925,0.953972
+kubernetes,combined,Linear SVM,17,0.9279815632801998,0.9594720000000001
+kubernetes,combined,Majority,18,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,18,0.4789953109577986,0.479
+kubernetes,combined,MNB,18,0.8917293233082706,0.93052
+kubernetes,combined,LR,18,0.923969587835134,0.9420320000000001
+kubernetes,combined,Linear SVM,18,0.9199074129693927,0.9546919999999999
+kubernetes,combined,Majority,19,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,19,0.4789953109577986,0.479
+kubernetes,combined,MNB,19,0.8602137020741671,0.907356
+kubernetes,combined,LR,19,0.8988761232509825,0.9214279999999999
+kubernetes,combined,Linear SVM,19,0.896709857991097,0.934752
+kubernetes,combined,Majority,20,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,20,0.4789953109577986,0.479
+kubernetes,combined,MNB,20,0.8976791217257318,0.9343440000000001
+kubernetes,combined,LR,20,0.9359743897559023,0.9452879999999999
+kubernetes,combined,Linear SVM,20,0.9269543464665416,0.954252
+kubernetes,combined,Majority,21,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,21,0.4789953109577986,0.479
+kubernetes,combined,MNB,21,0.880525806927696,0.9272959999999999
+kubernetes,combined,LR,21,0.9108908412805687,0.937696
+kubernetes,combined,Linear SVM,21,0.9108351341630676,0.942972
+kubernetes,combined,Majority,22,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,22,0.4789953109577986,0.479
+kubernetes,combined,MNB,22,0.8868450909294825,0.935064
+kubernetes,combined,LR,22,0.920999920999921,0.952844
+kubernetes,combined,Linear SVM,22,0.9219622297191841,0.955932
+kubernetes,combined,Majority,23,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,23,0.4789953109577986,0.479
+kubernetes,combined,MNB,23,0.8666531648818577,0.908628
+kubernetes,combined,LR,23,0.9039446721311475,0.9247759999999999
+kubernetes,combined,Linear SVM,23,0.8949116206729859,0.936448
+kubernetes,combined,Majority,24,0.3333333333333333,0.5
+kubernetes,combined,Stratified random,24,0.4789953109577986,0.479
+kubernetes,combined,MNB,24,0.8744020280555725,0.914304
+kubernetes,combined,LR,24,0.90093808630394,0.924168
+kubernetes,combined,Linear SVM,24,0.9057644110275689,0.932032
+kubernetes,combined_no_template,Majority,0,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,0,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,0,0.8044507020219798,0.8822960000000001
+kubernetes,combined_no_template,LR,0,0.8328393586236373,0.899572
+kubernetes,combined_no_template,Linear SVM,0,0.8228893058161351,0.899248
+kubernetes,combined_no_template,Majority,1,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,1,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,1,0.8039050900635908,0.870132
+kubernetes,combined_no_template,LR,1,0.8069905425365843,0.8947080000000001
+kubernetes,combined_no_template,Linear SVM,1,0.807870120201256,0.89232
+kubernetes,combined_no_template,Majority,2,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,2,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,2,0.7905372968888273,0.873736
+kubernetes,combined_no_template,LR,2,0.824936802185589,0.89534
+kubernetes,combined_no_template,Linear SVM,2,0.8169470977112385,0.893296
+kubernetes,combined_no_template,Majority,3,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,3,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,3,0.8086124401913876,0.876364
+kubernetes,combined_no_template,LR,3,0.8278009378841942,0.8967919999999999
+kubernetes,combined_no_template,Linear SVM,3,0.8307154326422717,0.901532
+kubernetes,combined_no_template,Majority,4,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,4,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,4,0.824985823851732,0.8861600000000001
+kubernetes,combined_no_template,LR,4,0.8379837983798379,0.9010519999999999
+kubernetes,combined_no_template,Linear SVM,4,0.8309714341723751,0.89776
+kubernetes,combined_no_template,Majority,5,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,5,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,5,0.8167491295583653,0.885876
+kubernetes,combined_no_template,LR,5,0.8379585173804494,0.9015799999999999
+kubernetes,combined_no_template,Linear SVM,5,0.8237963085326637,0.898736
+kubernetes,combined_no_template,Majority,6,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,6,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,6,0.7979345307879753,0.871068
+kubernetes,combined_no_template,LR,6,0.8159933757615274,0.8905839999999999
+kubernetes,combined_no_template,Linear SVM,6,0.820969743886717,0.8922080000000001
+kubernetes,combined_no_template,Majority,7,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,7,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,7,0.8032918506623846,0.881696
+kubernetes,combined_no_template,LR,7,0.827724358974359,0.9013
+kubernetes,combined_no_template,Linear SVM,7,0.8227303728971767,0.894908
+kubernetes,combined_no_template,Majority,8,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,8,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,8,0.8008548231660881,0.8716160000000001
+kubernetes,combined_no_template,LR,8,0.8169998169998169,0.8967439999999999
+kubernetes,combined_no_template,Linear SVM,8,0.8219971519544313,0.8919560000000001
+kubernetes,combined_no_template,Majority,9,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,9,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,9,0.813605589427228,0.87852
+kubernetes,combined_no_template,LR,9,0.8309795485253716,0.895216
+kubernetes,combined_no_template,Linear SVM,9,0.8069303018389639,0.8909400000000001
+kubernetes,combined_no_template,Majority,10,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,10,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,10,0.8076275669696533,0.880728
+kubernetes,combined_no_template,LR,10,0.8269610662399041,0.8958920000000001
+kubernetes,combined_no_template,Linear SVM,10,0.8259157432197184,0.8931239999999999
+kubernetes,combined_no_template,Majority,11,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,11,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,11,0.7928705440900563,0.857364
+kubernetes,combined_no_template,LR,11,0.8119879672299026,0.8809880000000001
+kubernetes,combined_no_template,Linear SVM,11,0.8098714731158263,0.881356
+kubernetes,combined_no_template,Majority,12,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,12,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,12,0.8025258646009068,0.8815
+kubernetes,combined_no_template,LR,12,0.8348611182004065,0.90476
+kubernetes,combined_no_template,Linear SVM,12,0.8318055672357245,0.9121640000000001
+kubernetes,combined_no_template,Majority,13,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,13,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,13,0.8118306475828245,0.8856200000000001
+kubernetes,combined_no_template,LR,13,0.8269790644668005,0.905052
+kubernetes,combined_no_template,Linear SVM,13,0.8209052588819485,0.896168
+kubernetes,combined_no_template,Majority,14,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,14,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,14,0.8176469645233171,0.882716
+kubernetes,combined_no_template,LR,14,0.8329116102418179,0.8984840000000001
+kubernetes,combined_no_template,Linear SVM,14,0.8138540615842821,0.8952519999999999
+kubernetes,combined_no_template,Majority,15,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,15,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,15,0.8094848470263593,0.880036
+kubernetes,combined_no_template,LR,15,0.8199539082004993,0.896596
+kubernetes,combined_no_template,Linear SVM,15,0.8186952266760424,0.898224
+kubernetes,combined_no_template,Majority,16,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,16,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,16,0.7985921491019314,0.8668719999999999
+kubernetes,combined_no_template,LR,16,0.8119247699079633,0.887772
+kubernetes,combined_no_template,Linear SVM,16,0.8009122022812061,0.887736
+kubernetes,combined_no_template,Majority,17,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,17,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,17,0.8286530223702998,0.895984
+kubernetes,combined_no_template,LR,17,0.8449179616016873,0.9112560000000001
+kubernetes,combined_no_template,Linear SVM,17,0.8399481431983963,0.9076320000000001
+kubernetes,combined_no_template,Majority,18,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,18,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,18,0.8159263705482193,0.8885080000000001
+kubernetes,combined_no_template,LR,18,0.85,0.914636
+kubernetes,combined_no_template,Linear SVM,18,0.8489998489998489,0.913344
+kubernetes,combined_no_template,Majority,19,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,19,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,19,0.7895150426582846,0.859376
+kubernetes,combined_no_template,LR,19,0.8099079954698074,0.8805839999999999
+kubernetes,combined_no_template,Linear SVM,19,0.8068592003570603,0.882468
+kubernetes,combined_no_template,Majority,20,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,20,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,20,0.826787815073465,0.8914200000000001
+kubernetes,combined_no_template,LR,20,0.8449874439829625,0.9058519999999999
+kubernetes,combined_no_template,Linear SVM,20,0.8389805166425137,0.8989120000000002
+kubernetes,combined_no_template,Majority,21,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,21,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,21,0.8034267925270088,0.8816999999999999
+kubernetes,combined_no_template,LR,21,0.8258997182377049,0.896052
+kubernetes,combined_no_template,Linear SVM,21,0.8198587692751116,0.8925839999999998
+kubernetes,combined_no_template,Majority,22,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,22,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,22,0.8007271955306815,0.8810000000000001
+kubernetes,combined_no_template,LR,22,0.8249494103795998,0.907004
+kubernetes,combined_no_template,Linear SVM,22,0.8269084345618832,0.9012519999999999
+kubernetes,combined_no_template,Majority,23,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,23,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,23,0.7829633208012154,0.851988
+kubernetes,combined_no_template,LR,23,0.7999967999487991,0.8751559999999999
+kubernetes,combined_no_template,Linear SVM,23,0.8019611843921408,0.8824679999999999
+kubernetes,combined_no_template,Majority,24,0.3333333333333333,0.5
+kubernetes,combined_no_template,Stratified random,24,0.4789953109577986,0.479
+kubernetes,combined_no_template,MNB,24,0.8066083819734964,0.8794200000000001
+kubernetes,combined_no_template,LR,24,0.83989176683438,0.897056
+kubernetes,combined_no_template,Linear SVM,24,0.8188026761142884,0.894136
+eclipse,combined,Majority,0,0.38362068965517243,0.5
+eclipse,combined,Stratified random,0,0.465772165219679,0.46639617145235124
+eclipse,combined,MNB,0,0.594551282051282,0.7430295464003329
+eclipse,combined,LR,0,0.6182038834951457,0.7923429047024553
+eclipse,combined,Linear SVM,0,0.7205818497611811,0.7825634623387433
+eclipse,combined,Majority,1,0.3826086956521739,0.5
+eclipse,combined,Stratified random,1,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,1,0.7191152670383025,0.8383838383838385
+eclipse,combined,LR,1,0.7464285714285714,0.8406986531986532
+eclipse,combined,Linear SVM,1,0.7351327627825324,0.815446127946128
+eclipse,combined,Majority,2,0.3826086956521739,0.5
+eclipse,combined,Stratified random,2,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,2,0.5829287298447521,0.7230639730639731
+eclipse,combined,LR,2,0.6345588235294117,0.7954545454545454
+eclipse,combined,Linear SVM,2,0.7260047411654447,0.7910353535353536
+eclipse,combined,Majority,3,0.3826086956521739,0.5
+eclipse,combined,Stratified random,3,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,3,0.6693627450980393,0.8026094276094277
+eclipse,combined,LR,3,0.7020919498891087,0.8333333333333334
+eclipse,combined,Linear SVM,3,0.7684782608695653,0.8432239057239058
+eclipse,combined,Majority,4,0.3852813852813853,0.5
+eclipse,combined,Stratified random,4,0.45384615384615384,0.45431418274326896
+eclipse,combined,MNB,4,0.7106514356282803,0.8223447106211575
+eclipse,combined,LR,4,0.7322872955056863,0.8971804112783549
+eclipse,combined,Linear SVM,4,0.8011204481792717,0.8783124867500531
+eclipse,combined,Majority,5,0.38362068965517243,0.5
+eclipse,combined,Stratified random,5,0.465772165219679,0.46639617145235124
+eclipse,combined,MNB,5,0.6239833669663059,0.8087806908031627
+eclipse,combined,LR,5,0.6751554280248685,0.8562213899292551
+eclipse,combined,Linear SVM,5,0.7474444741771475,0.8533083645443196
+eclipse,combined,Majority,6,0.3826086956521739,0.5
+eclipse,combined,Stratified random,6,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,6,0.65889761734727,0.7967171717171717
+eclipse,combined,LR,6,0.7348767737117252,0.8560606060606061
+eclipse,combined,Linear SVM,6,0.7427536231884058,0.831439393939394
+eclipse,combined,Majority,7,0.3826086956521739,0.5
+eclipse,combined,Stratified random,7,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,7,0.6390186225243866,0.7779882154882154
+eclipse,combined,LR,7,0.6893881170558676,0.8322811447811449
+eclipse,combined,Linear SVM,7,0.8095800032183662,0.8265993265993267
+eclipse,combined,Majority,8,0.3826086956521739,0.5
+eclipse,combined,Stratified random,8,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,8,0.7136271967732641,0.8316498316498316
+eclipse,combined,LR,8,0.7295238095238095,0.8383838383838385
+eclipse,combined,Linear SVM,8,0.7960095770151636,0.8289141414141414
+eclipse,combined,Majority,9,0.3852813852813853,0.5
+eclipse,combined,Stratified random,9,0.45384615384615384,0.45431418274326896
+eclipse,combined,MNB,9,0.6227964259840618,0.7691329234683062
+eclipse,combined,LR,9,0.6542207792207793,0.799872800508798
+eclipse,combined,Linear SVM,9,0.7117521367521367,0.7892728429086283
+eclipse,combined,Majority,10,0.38362068965517243,0.5
+eclipse,combined,Stratified random,10,0.465772165219679,0.46639617145235124
+eclipse,combined,MNB,10,0.6520268265178942,0.7598834789846026
+eclipse,combined,LR,10,0.6876213592233009,0.8166874739908447
+eclipse,combined,Linear SVM,10,0.7581956035564283,0.8121098626716604
+eclipse,combined,Majority,11,0.3826086956521739,0.5
+eclipse,combined,Stratified random,11,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,11,0.6405063291139241,0.765993265993266
+eclipse,combined,LR,11,0.6632001459587666,0.8383838383838385
+eclipse,combined,Linear SVM,11,0.7420940170940171,0.8489057239057239
+eclipse,combined,Majority,12,0.3826086956521739,0.5
+eclipse,combined,Stratified random,12,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,12,0.6997885835095138,0.8486952861952862
+eclipse,combined,LR,12,0.6977437207322265,0.8724747474747474
+eclipse,combined,Linear SVM,12,0.7705235940530059,0.8385942760942761
+eclipse,combined,Majority,13,0.3826086956521739,0.5
+eclipse,combined,Stratified random,13,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,13,0.6570876599855108,0.7523148148148148
+eclipse,combined,LR,13,0.6850686327399149,0.7632575757575757
+eclipse,combined,Linear SVM,13,0.7117521367521367,0.7670454545454546
+eclipse,combined,Majority,14,0.3852813852813853,0.5
+eclipse,combined,Stratified random,14,0.45384615384615384,0.45431418274326896
+eclipse,combined,MNB,14,0.6570876599855108,0.8043247827008693
+eclipse,combined,LR,14,0.6934476923974561,0.8573245707017172
+eclipse,combined,Linear SVM,14,0.7791128037333047,0.8446046215815137
+eclipse,combined,Majority,15,0.38362068965517243,0.5
+eclipse,combined,Stratified random,15,0.465772165219679,0.46639617145235124
+eclipse,combined,MNB,15,0.6067670970827356,0.7203495630461924
+eclipse,combined,LR,15,0.6448333622133657,0.7336662505201831
+eclipse,combined,Linear SVM,15,0.6402997056462403,0.7243029546400334
+eclipse,combined,Majority,16,0.3826086956521739,0.5
+eclipse,combined,Stratified random,16,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,16,0.6703682790639311,0.8188131313131314
+eclipse,combined,LR,16,0.6995270102066218,0.8798400673400673
+eclipse,combined,Linear SVM,16,0.7351327627825324,0.8556397306397305
+eclipse,combined,Majority,17,0.3826086956521739,0.5
+eclipse,combined,Stratified random,17,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,17,0.6725982855453739,0.7803030303030303
+eclipse,combined,LR,17,0.7229677800768548,0.8373316498316499
+eclipse,combined,Linear SVM,17,0.8138925294888597,0.8547979797979798
+eclipse,combined,Majority,18,0.3826086956521739,0.5
+eclipse,combined,Stratified random,18,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,18,0.7234822451317297,0.7887205387205387
+eclipse,combined,LR,18,0.7136271967732641,0.835016835016835
+eclipse,combined,Linear SVM,18,0.7892728429086283,0.8247053872053872
+eclipse,combined,Majority,19,0.3852813852813853,0.5
+eclipse,combined,Stratified random,19,0.45384615384615384,0.45431418274326896
+eclipse,combined,MNB,19,0.6648165869218501,0.8259486962052152
+eclipse,combined,LR,19,0.7172018919591735,0.8619885520457918
+eclipse,combined,Linear SVM,19,0.7841580814051681,0.8490566037735848
+eclipse,combined,Majority,20,0.38362068965517243,0.5
+eclipse,combined,Stratified random,20,0.465772165219679,0.46639617145235124
+eclipse,combined,MNB,20,0.6121794871794872,0.739284228048273
+eclipse,combined,LR,20,0.6712235133287765,0.8087806908031627
+eclipse,combined,Linear SVM,20,0.72437641723356,0.8139825218476904
+eclipse,combined,Majority,21,0.3826086956521739,0.5
+eclipse,combined,Stratified random,21,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,21,0.716466995536763,0.8360690235690237
+eclipse,combined,LR,21,0.729991356957649,0.876473063973064
+eclipse,combined,Linear SVM,21,0.7641196013289037,0.8455387205387205
+eclipse,combined,Majority,22,0.3826086956521739,0.5
+eclipse,combined,Stratified random,22,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,22,0.6788095238095239,0.7527356902356902
+eclipse,combined,LR,22,0.716466995536763,0.7901936026936027
+eclipse,combined,Linear SVM,22,0.7334120045057126,0.8036616161616161
+eclipse,combined,Majority,23,0.3826086956521739,0.5
+eclipse,combined,Stratified random,23,0.4635807395583932,0.46422558922558926
+eclipse,combined,MNB,23,0.622970052485335,0.8011363636363636
+eclipse,combined,LR,23,0.6766194331983806,0.8316498316498316
+eclipse,combined,Linear SVM,23,0.6915622389306599,0.8009259259259258
+eclipse,combined,Majority,24,0.3852813852813853,0.5
+eclipse,combined,Stratified random,24,0.45384615384615384,0.45431418274326896
+eclipse,combined,MNB,24,0.6850686327399149,0.8189527241891033
+eclipse,combined,LR,24,0.729991356957649,0.8516005935976256
+eclipse,combined,Linear SVM,24,0.7657887736100026,0.8386686453254187
+eclipse,combined_no_template,Majority,0,0.38362068965517243,0.5
+eclipse,combined_no_template,Stratified random,0,0.465772165219679,0.46639617145235124
+eclipse,combined_no_template,MNB,0,0.5645933014354068,0.7307532251352475
+eclipse,combined_no_template,LR,0,0.6123290900518623,0.7723678734914691
+eclipse,combined_no_template,Linear SVM,0,0.7050586191923578,0.762796504369538
+eclipse,combined_no_template,Majority,1,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,1,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,1,0.6742332769862353,0.8152356902356903
+eclipse,combined_no_template,LR,1,0.7191152670383025,0.8276515151515151
+eclipse,combined_no_template,Linear SVM,1,0.7441441441441441,0.7925084175084176
+eclipse,combined_no_template,Majority,2,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,2,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,2,0.576841209025117,0.7308501683501684
+eclipse,combined_no_template,LR,2,0.6399420429847863,0.7948232323232323
+eclipse,combined_no_template,Linear SVM,2,0.7311042579667804,0.7735690235690236
+eclipse,combined_no_template,Majority,3,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,3,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,3,0.6703682790639311,0.8005050505050506
+eclipse,combined_no_template,LR,3,0.6997885835095138,0.8106060606060607
+eclipse,combined_no_template,Linear SVM,3,0.73992673992674,0.8181818181818182
+eclipse,combined_no_template,Majority,4,0.3852813852813853,0.5
+eclipse,combined_no_template,Stratified random,4,0.45384615384615384,0.45431418274326896
+eclipse,combined_no_template,MNB,4,0.6150234741784038,0.7962688149247403
+eclipse,combined_no_template,LR,4,0.6995270102066218,0.8706805172779309
+eclipse,combined_no_template,Linear SVM,4,0.7530434782608696,0.8560525757896967
+eclipse,combined_no_template,Majority,5,0.38362068965517243,0.5
+eclipse,combined_no_template,Stratified random,5,0.465772165219679,0.46639617145235124
+eclipse,combined_no_template,MNB,5,0.6239833669663059,0.811069496462755
+eclipse,combined_no_template,LR,5,0.6903131401814457,0.8568456096545984
+eclipse,combined_no_template,Linear SVM,5,0.7648151095548836,0.8570536828963795
+eclipse,combined_no_template,Majority,6,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,6,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,6,0.6278825995807128,0.7800925925925926
+eclipse,combined_no_template,LR,6,0.7172018919591735,0.8308080808080808
+eclipse,combined_no_template,Linear SVM,6,0.7231968810916178,0.8127104377104377
+eclipse,combined_no_template,Majority,7,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,7,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,7,0.6171568627450981,0.7687289562289563
+eclipse,combined_no_template,LR,7,0.6831101714822645,0.8196548821548822
+eclipse,combined_no_template,Linear SVM,7,0.7705235940530059,0.813973063973064
+eclipse,combined_no_template,Majority,8,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,8,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,8,0.6405063291139241,0.811026936026936
+eclipse,combined_no_template,LR,8,0.7126190476190476,0.8242845117845118
+eclipse,combined_no_template,Linear SVM,8,0.7684782608695653,0.8106060606060604
+eclipse,combined_no_template,Majority,9,0.3852813852813853,0.5
+eclipse,combined_no_template,Stratified random,9,0.45384615384615384,0.45431418274326896
+eclipse,combined_no_template,MNB,9,0.5997549019607843,0.7589569641721433
+eclipse,combined_no_template,LR,9,0.6481705560357246,0.7816408734365062
+eclipse,combined_no_template,Linear SVM,9,0.6940314587373411,0.7704049183803265
+eclipse,combined_no_template,Majority,10,0.38362068965517243,0.5
+eclipse,combined_no_template,Stratified random,10,0.465772165219679,0.46639617145235124
+eclipse,combined_no_template,MNB,10,0.5878446115288221,0.7486475239284228
+eclipse,combined_no_template,LR,10,0.6876213592233009,0.805243445692884
+eclipse,combined_no_template,Linear SVM,10,0.7361050803300043,0.795672076570953
+eclipse,combined_no_template,Majority,11,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,11,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,11,0.5667077841978836,0.7508417508417508
+eclipse,combined_no_template,LR,11,0.6405063291139241,0.8202861952861953
+eclipse,combined_no_template,Linear SVM,11,0.6902367650971003,0.8152356902356903
+eclipse,combined_no_template,Majority,12,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,12,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,12,0.6405063291139241,0.8472222222222222
+eclipse,combined_no_template,LR,12,0.6804719333454965,0.8558501683501684
+eclipse,combined_no_template,Linear SVM,12,0.763879203990774,0.8221801346801346
+eclipse,combined_no_template,Majority,13,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,13,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,13,0.6169144864797038,0.7497895622895623
+eclipse,combined_no_template,LR,13,0.6997885835095138,0.7594696969696969
+eclipse,combined_no_template,Linear SVM,13,0.7355679702048417,0.7489478114478114
+eclipse,combined_no_template,Majority,14,0.3852813852813853,0.5
+eclipse,combined_no_template,Stratified random,14,0.45384615384615384,0.45431418274326896
+eclipse,combined_no_template,MNB,14,0.6570876599855108,0.7829128683485267
+eclipse,combined_no_template,LR,14,0.717018732562774,0.8376086495654017
+eclipse,combined_no_template,Linear SVM,14,0.7758838383838385,0.830188679245283
+eclipse,combined_no_template,Majority,15,0.38362068965517243,0.5
+eclipse,combined_no_template,Stratified random,15,0.465772165219679,0.46639617145235124
+eclipse,combined_no_template,MNB,15,0.5240384615384616,0.7005826050769872
+eclipse,combined_no_template,LR,15,0.6175581395348837,0.7126508531002913
+eclipse,combined_no_template,Linear SVM,15,0.6190323955669224,0.7012068248023304
+eclipse,combined_no_template,Majority,16,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,16,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,16,0.6344916344916345,0.8053451178451179
+eclipse,combined_no_template,LR,16,0.6766194331983806,0.8606902356902357
+eclipse,combined_no_template,Linear SVM,16,0.7464697289401072,0.8375420875420875
+eclipse,combined_no_template,Majority,17,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,17,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,17,0.634732417341113,0.7718855218855218
+eclipse,combined_no_template,LR,17,0.7100180874029991,0.8200757575757577
+eclipse,combined_no_template,Linear SVM,17,0.7908249158249159,0.8308080808080808
+eclipse,combined_no_template,Majority,18,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,18,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,18,0.6570876599855108,0.7725168350168351
+eclipse,combined_no_template,LR,18,0.687152133580705,0.8133417508417509
+eclipse,combined_no_template,Linear SVM,18,0.7441170235319059,0.7962962962962963
+eclipse,combined_no_template,Majority,19,0.3852813852813853,0.5
+eclipse,combined_no_template,Stratified random,19,0.45384615384615384,0.45431418274326896
+eclipse,combined_no_template,MNB,19,0.6278825995807128,0.8329446682213272
+eclipse,combined_no_template,LR,19,0.7172018919591735,0.8598685605257579
+eclipse,combined_no_template,Linear SVM,19,0.7841580814051681,0.856688573245707
+eclipse,combined_no_template,Majority,20,0.38362068965517243,0.5
+eclipse,combined_no_template,Stratified random,20,0.465772165219679,0.46639617145235124
+eclipse,combined_no_template,MNB,20,0.5861470191009068,0.7507282563462339
+eclipse,combined_no_template,LR,20,0.6595238095238095,0.8129421556387849
+eclipse,combined_no_template,Linear SVM,20,0.7306072695035462,0.795880149812734
+eclipse,combined_no_template,Majority,21,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,21,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,21,0.6047570850202428,0.8213383838383839
+eclipse,combined_no_template,LR,21,0.6972630365888792,0.8619528619528619
+eclipse,combined_no_template,Linear SVM,21,0.7721885835532785,0.8327020202020202
+eclipse,combined_no_template,Majority,22,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,22,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,22,0.6768772973919132,0.7512626262626263
+eclipse,combined_no_template,LR,22,0.7136271967732641,0.7830387205387205
+eclipse,combined_no_template,Linear SVM,22,0.7329153605015675,0.7901936026936027
+eclipse,combined_no_template,Majority,23,0.3826086956521739,0.5
+eclipse,combined_no_template,Stratified random,23,0.4635807395583932,0.46422558922558926
+eclipse,combined_no_template,MNB,23,0.5979407979407979,0.7962962962962963
+eclipse,combined_no_template,LR,23,0.6525503482025221,0.8244949494949494
+eclipse,combined_no_template,Linear SVM,23,0.6915622389306599,0.7803030303030303
+eclipse,combined_no_template,Majority,24,0.3852813852813853,0.5
+eclipse,combined_no_template,Stratified random,24,0.45384615384615384,0.45431418274326896
+eclipse,combined_no_template,MNB,24,0.6227226720647774,0.7860928556285774
+eclipse,combined_no_template,LR,24,0.7266757246376812,0.8267966928132288
+eclipse,combined_no_template,Linear SVM,24,0.7675695654469612,0.8185287258850965
